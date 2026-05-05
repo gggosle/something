@@ -330,7 +330,7 @@ function App() {
   }
 
   return (
-    <main className="flex h-screen w-screen overflow-hidden bg-gray-50 font-sans text-sm text-black">
+    <main className="flex h-full w-full overflow-hidden bg-gray-50 font-sans text-sm text-black">
       <LeftNav />
 
       <section className="flex min-w-0 flex-1 flex-col">
@@ -395,4 +395,3 @@ function App() {
 }
 
 export default App;
-
